@@ -1,0 +1,47 @@
+\begin{table}[!htbp]
+\caption{Parameter tuning for V1: the ten best configurations by Friedman average rank and pairwise comparisons of parameter levels}
+\label{tab:app-tune-v1}
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rccccccc@{}}\toprule
+Rank & $N$ & $G_{\max}$ & $p_c$ & $p_m$ & Avg.\ rank & Mean HV & CPU (s) \\ \midrule
+1 & 200 & 600 & 0.9 & 0.6 & 7.33 & 0.507 & 129 \\
+2 & 200 & 400 & 0.9 & 0.6 & 7.67 & 0.503 & 128 \\
+3 & 200 & 600 & 0.8 & 0.4 & 10.00 & 0.451 & 121 \\
+4 & 200 & 400 & 0.8 & 0.4 & 10.33 & 0.451 & 120 \\
+5 & 200 & 600 & 0.6 & 0.6 & 12.00 & 0.472 & 132 \\
+6 & 200 & 400 & 0.6 & 0.6 & 12.33 & 0.469 & 129 \\
+7 & 200 & 600 & 0.8 & 0.6 & 15.33 & 0.497 & 132 \\
+8 & 200 & 400 & 0.8 & 0.6 & 15.67 & 0.495 & 131 \\
+9 & 150 & 600 & 0.9 & 0.6 & 17.00 & 0.475 & 91 \\
+10 & 150 & 400 & 0.9 & 0.6 & 17.33 & 0.474 & 91 \\
+\midrule
+\multicolumn{8}{@{}l}{Holm-adjusted $p$ values of pairwise Mann--Whitney tests between levels (instance-standardized HV):} \\
+\multicolumn{8}{@{}l}{$N$: 100 vs.\ 150: $<10^{-4}$; 100 vs.\ 200: $<10^{-4}$; 150 vs.\ 200: $<10^{-4}$} \\
+\multicolumn{8}{@{}l}{$G_{\max}$: 200 vs.\ 400: $<10^{-4}$; 200 vs.\ 600: $<10^{-4}$; 400 vs.\ 600: 0.7471} \\
+\multicolumn{8}{@{}l}{$p_c$: 0.6 vs.\ 0.8: 0.0253; 0.6 vs.\ 0.9: 0.2858; 0.8 vs.\ 0.9: 0.2858} \\
+\multicolumn{8}{@{}l}{$p_m$: 0.2 vs.\ 0.4: $<10^{-4}$; 0.2 vs.\ 0.6: $<10^{-4}$; 0.4 vs.\ 0.6: $<10^{-4}$} \\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table}[!htbp]
+\caption{Parameter tuning for V2: the ten best configurations by Friedman average rank and pairwise comparisons of parameter levels}
+\label{tab:app-tune-v2}
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rccccccc@{}}\toprule
+Rank & $N$ & $G_{\max}$ & $p_c$ & $p_m$ & Avg.\ rank & Mean HV & CPU (s) \\ \midrule
+1 & 200 & 600 & 0.6 & 0.6 & 9.50 & 0.578 & 321 \\
+2 & 100 & 600 & 0.6 & 0.6 & 9.83 & 0.569 & 176 \\
+3 & 200 & 400 & 0.6 & 0.6 & 9.83 & 0.578 & 320 \\
+4 & 100 & 400 & 0.6 & 0.6 & 12.17 & 0.557 & 171 \\
+5 & 200 & 600 & 0.9 & 0.6 & 14.00 & 0.596 & 262 \\
+6 & 200 & 400 & 0.9 & 0.6 & 15.00 & 0.591 & 274 \\
+7 & 150 & 600 & 0.6 & 0.6 & 20.17 & 0.546 & 221 \\
+8 & 150 & 400 & 0.6 & 0.6 & 20.17 & 0.546 & 224 \\
+9 & 200 & 400 & 0.8 & 0.4 & 21.00 & 0.510 & 246 \\
+10 & 200 & 600 & 0.8 & 0.4 & 21.00 & 0.510 & 247 \\
+\midrule
+\multicolumn{8}{@{}l}{Holm-adjusted $p$ values of pairwise Mann--Whitney tests between levels (instance-standardized HV):} \\
+\multicolumn{8}{@{}l}{$N$: 100 vs.\ 150: 0.0001; 100 vs.\ 200: $<10^{-4}$; 150 vs.\ 200: $<10^{-4}$} \\
+\multicolumn{8}{@{}l}{$G_{\max}$: 200 vs.\ 400: $<10^{-4}$; 200 vs.\ 600: $<10^{-4}$; 400 vs.\ 600: 0.902} \\
+\multicolumn{8}{@{}l}{$p_c$: 0.6 vs.\ 0.8: 0.8849; 0.6 vs.\ 0.9: 1; 0.8 vs.\ 0.9: 1} \\
+\multicolumn{8}{@{}l}{$p_m$: 0.2 vs.\ 0.4: $<10^{-4}$; 0.2 vs.\ 0.6: $<10^{-4}$; 0.4 vs.\ 0.6: 0.0004} \\
+\bottomrule\end{tabular}\end{table}

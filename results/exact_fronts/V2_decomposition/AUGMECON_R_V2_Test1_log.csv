@@ -1,0 +1,4 @@
+﻿e3,e2,status,runtime,gap_pct,dist,time,seqcar,check_dist,check_time,check_seqcar
+4,-7.83,OPTIMAL,0.001,0.0,992.25,60.425,4.0,992.25,60.425,4.0
+4,60.4275,OPTIMAL,0.001,0.0,1086.15,64.925,4.0,1086.15,64.925,4.0
+4,64.9275,INFEASIBLE,0.001,,,,,,,

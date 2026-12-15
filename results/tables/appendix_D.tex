@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\caption{Detailed ablation results for V1 (mean HV over 30 runs; Vargha--Delaney $A_{12}$ against the full algorithm in parentheses)}
+\label{tab:app-abl-v1}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}\toprule
+Variant & Test 5 & Test 6 & Test 13 & Test 14 & Test 21 & Test 22 \\ \midrule
+Full (C1--C5) & 0.572 & 0.203 & 0.961 & 0.398 & 0.498 & 0.579 \\
+without C2 & 0.572 (0.50) & 0.203 (0.52) & 0.798 (0.04)$^{-}$ & 0.195 (0.09)$^{-}$ & 0.308 (0.17)$^{-}$ & 0.201 (0.01)$^{-}$ \\
+without C3 & 0.572 (0.50) & 0.203 (0.50) & 0.960 (0.50) & 0.397 (0.49) & 0.497 (0.50) & 0.579 (0.50) \\
+without C4 & 0.572 (0.50) & 0.202 (0.34)$^{-}$ & 0.952 (0.43) & 0.397 (0.49) & 0.497 (0.49) & 0.578 (0.49) \\
+without C5 & 0.572 (0.50) & 0.202 (0.24)$^{-}$ & 0.959 (0.49) & 0.397 (0.49) & 0.496 (0.49) & 0.577 (0.48) \\
+without compound move & 0.572 (0.50) & 0.203 (0.50) & 0.958 (0.48) & 0.398 (0.50) & 0.498 (0.50) & 0.579 (0.50) \\
+without C3--C5 & 0.572 (0.50) & 0.202 (0.13)$^{-}$ & 0.942 (0.35) & 0.395 (0.47) & 0.493 (0.48) & 0.575 (0.48) \\
+without C1 (and C3--C5) & 0.572 (0.50) & 0.202 (0.13)$^{-}$ & 0.942 (0.35) & 0.395 (0.47) & 0.493 (0.48) & 0.575 (0.48) \\
+none (baseline NSGA-II) & 0.106 (0.00)$^{-}$ & 0.183 (0.01)$^{-}$ & 0.643 (0.00)$^{-}$ & 0.171 (0.07)$^{-}$ & 0.299 (0.17)$^{-}$ & 0.187 (0.01)$^{-}$ \\
+\bottomrule\end{tabular}
+\par\vspace{2pt}{\scriptsize $A_{12}$ is the probability that a run of the variant attains a higher HV than a run of the full algorithm. $^{-}$/$^{+}$: significantly worse/better (Mann--Whitney, Holm, $\alpha=0.05$).}
+\end{table}
+
+\begin{table}[!htbp]
+\caption{Detailed ablation results for V2 (mean HV over 20 runs; Vargha--Delaney $A_{12}$ against the full algorithm in parentheses)}
+\label{tab:app-abl-v2}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}\toprule
+Variant & Test 5 & Test 6 & Test 13 & Test 14 & Test 21 & Test 22 \\ \midrule
+Full (C1--C5) & 0.567 & 0.540 & 0.870 & 0.550 & 0.661 & 0.120 \\
+without C2 & 0.567 (0.50) & 0.540 (0.50) & 0.625 (0.06)$^{-}$ & 0.333 (0.20)$^{-}$ & 0.429 (0.17)$^{-}$ & 0.181 (0.68) \\
+without C3 & 0.567 (0.50) & 0.540 (0.10)$^{-}$ & 0.870 (0.50) & 0.550 (0.50) & 0.661 (0.50) & 0.120 (0.49) \\
+without C4 & 0.567 (0.50) & 0.540 (0.40) & 0.870 (0.49) & 0.549 (0.49) & 0.658 (0.48) & 0.115 (0.48) \\
+without C5 & 0.567 (0.50) & 0.540 (0.00)$^{-}$ & 0.869 (0.50) & 0.543 (0.48) & 0.655 (0.48) & 0.107 (0.46) \\
+without compound move & 0.567 (0.50) & 0.540 (0.50) & 0.870 (0.50) & 0.548 (0.50) & 0.659 (0.50) & 0.117 (0.51) \\
+without C3--C5 & 0.567 (0.42) & 0.534 (0.00)$^{-}$ & 0.868 (0.49) & 0.543 (0.47) & 0.654 (0.47) & 0.103 (0.45) \\
+without C1 (and C3--C5) & 0.567 (0.42) & 0.534 (0.00)$^{-}$ & 0.868 (0.49) & 0.543 (0.47) & 0.654 (0.47) & 0.101 (0.45) \\
+none (baseline NSGA-II) & 0.134 (0.00)$^{-}$ & 0.415 (0.00)$^{-}$ & 0.604 (0.06)$^{-}$ & 0.324 (0.19)$^{-}$ & 0.419 (0.14)$^{-}$ & 0.143 (0.58) \\
+\bottomrule\end{tabular}
+\par\vspace{2pt}{\scriptsize $A_{12}$ is the probability that a run of the variant attains a higher HV than a run of the full algorithm. $^{-}$/$^{+}$: significantly worse/better (Mann--Whitney, Holm, $\alpha=0.05$).}
+\end{table}

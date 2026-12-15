@@ -1,0 +1,11884 @@
+[
+ {
+  "dist": 590.83,
+  "time": 95.85,
+  "seqcar": 0,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 8,
+    "stops": [
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 8,
+    "stops": [
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 576.33,
+  "time": 93.195,
+  "seqcar": 0,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 8,
+    "stops": [
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 8,
+    "stops": [
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 574.2,
+  "time": 89.645,
+  "seqcar": 0,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 6,
+    "stops": [
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 6,
+    "stops": [
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 566.76,
+  "time": 89.39,
+  "seqcar": 0,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 6,
+    "stops": [
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 6,
+    "stops": [
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 560.72,
+  "time": 89.205,
+  "seqcar": 0,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 559.04,
+  "time": 89.04,
+  "seqcar": 0,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 530.43,
+  "time": 84.74,
+  "seqcar": 0,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 6,
+    "stops": [
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 6,
+    "stops": [
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 526.57,
+  "time": 83.1,
+  "seqcar": 0,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 584.96,
+  "time": 95.85,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 8,
+    "stops": [
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 572.94,
+  "time": 93.195,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 8,
+    "stops": [
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 571.02,
+  "time": 92.49,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 565.67,
+  "time": 91.77,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 560.59,
+  "time": 90.075,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 556.68,
+  "time": 89.645,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 6,
+    "stops": [
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 551.72,
+  "time": 89.39,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 6,
+    "stops": [
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 548.7,
+  "time": 89.205,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 548.13,
+  "time": 89.04,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 547.9,
+  "time": 88.435,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 523.29,
+  "time": 83.1,
+  "seqcar": 1,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 543.52,
+  "time": 95.85,
+  "seqcar": 2,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 538.75,
+  "time": 93.195,
+  "seqcar": 2,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 9,
+    "stops": [
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 534.29,
+  "time": 91.77,
+  "seqcar": 2,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 529.21,
+  "time": 90.075,
+  "seqcar": 2,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 526.73,
+  "time": 89.39,
+  "seqcar": 2,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 511.79,
+  "time": 84.74,
+  "seqcar": 2,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 6,
+    "stops": [
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 508.22,
+  "time": 83.1,
+  "seqcar": 2,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 625.45,
+  "time": 102.925,
+  "seqcar": 4,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 604.75,
+  "time": 102.655,
+  "seqcar": 4,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 592.35,
+  "time": 101.86,
+  "seqcar": 4,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 575.55,
+  "time": 101.205,
+  "seqcar": 4,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 562.5,
+  "time": 101.14,
+  "seqcar": 4,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 543.7,
+  "time": 100.845,
+  "seqcar": 4,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 4,
+    "stops": [
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 507.95,
+  "time": 96.98,
+  "seqcar": 4,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 10,
+    "stops": [
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dist": 493.15,
+  "time": 84.74,
+  "seqcar": 4,
+  "routes": [
+   {
+    "day": 1,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 1,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 1,
+    "stops": [
+     {
+      "node": 1,
+      "employee": 1,
+      "alt": false
+     },
+     {
+      "node": 9,
+      "employee": 9,
+      "alt": false
+     },
+     {
+      "node": 4,
+      "employee": 4,
+      "alt": false
+     },
+     {
+      "node": 6,
+      "employee": 6,
+      "alt": false
+     },
+     {
+      "node": 10,
+      "employee": 10,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 2,
+    "stops": [
+     {
+      "node": 2,
+      "employee": 2,
+      "alt": false
+     },
+     {
+      "node": 7,
+      "employee": 7,
+      "alt": false
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "driver": 3,
+    "stops": [
+     {
+      "node": 3,
+      "employee": 3,
+      "alt": false
+     },
+     {
+      "node": 8,
+      "employee": 8,
+      "alt": false
+     },
+     {
+      "node": 5,
+      "employee": 5,
+      "alt": false
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+﻿config,metric,-,=
+BASE_all_off,HV,6,0
+BASE_all_off,IGDp,6,0
+no_C1_archive,HV,1,5
+no_C1_archive,IGDp,1,5
+no_C2_drvmut,HV,4,2
+no_C2_drvmut,IGDp,4,2
+no_C3_polish,HV,0,6
+no_C3_polish,IGDp,0,6
+no_C4_PLS,HV,1,5
+no_C4_PLS,IGDp,1,5
+no_C5_climb,HV,1,5
+no_C5_climb,IGDp,1,5
+no_C5_compound,HV,0,6
+no_C5_compound,IGDp,0,6
+no_postopt,HV,1,5
+no_postopt,IGDp,1,5

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Fair long-term carpooling under hybrid work with meeting points: code and data"
+authors:
+  - family-names: "[Surname]"
+    given-names: "[Given name]"
+  - family-names: "Kıran"
+    given-names: "Ezgi"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Fair long-term carpooling under hybrid work with meeting points: An exact decomposition and a decomposition-based NSGA-II"
+  authors:
+    - family-names: "[Surname]"
+      given-names: "[Given name]"
+    - family-names: "Kıran"
+      given-names: "Ezgi"
+  journal: "[Journal]"
+  year: 2027

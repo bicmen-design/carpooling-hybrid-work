@@ -1,0 +1,6 @@
+{
+ "NSGA2_POP": 200,
+ "NSGA2_GEN": 600,
+ "NSGA2_CX": 0.6,
+ "NSGA2_MUT": 0.6
+}
